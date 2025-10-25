@@ -1,16 +1,27 @@
-# sugar_tracker
 
-A new Flutter project.
+# 🍬 Sugar Tracker App
 
-## Getting Started
+A mobile app that helps users track their daily sugar intake and monitor consumption habits over time.
 
-This project is a starting point for a Flutter application.
+## 📱 Features
+- Log daily sugar intake  
+- View weekly and monthly summaries  
+- Set personal sugar goals  
+- Simple and clean user interface  
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Tech Stack
+- **Flutter** (Dart) for cross-platform mobile development  
+- **Firebase** (optional) for data storage and authentication  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🚀 Getting Started
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/mozaid9/sugartrackerapp.git
+Open the project in VS Code or Android Studio
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Run:
+
+bash
+Copy code
+flutter pub get
+flutter run
