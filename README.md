@@ -21,7 +21,7 @@ Open the project in VS Code or Android Studio
 
 Run:
 
-bash
+
 Copy code
 flutter pub get
 flutter run
